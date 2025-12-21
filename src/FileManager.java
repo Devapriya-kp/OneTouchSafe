@@ -1,5 +1,6 @@
 import java.io.File;
 import java.io.FileReader;
+import java.io.FileWriter;
 import java.io.IOException;
 
 public class FileManager {
@@ -20,5 +21,11 @@ public class FileManager {
 
         reader.close();
         return content.toString();
+    }
+
+    public void writeFile(String path, String data) throws IOException {
+        FileWriter writer = new FileWriter(path);
+        writer.write(data);
+        writer.close();
     }
 }
