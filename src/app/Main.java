@@ -1,8 +1,8 @@
 package app;
 
-import ui.MainFrame;
 import javax.swing.SwingUtilities;
 import javax.swing.UIManager;
+import ui.MainFrame;
 
 public class Main {
     public static void main(String[] args) {
