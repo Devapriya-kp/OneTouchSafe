@@ -45,13 +45,13 @@ The project demonstrates:
 OneTouchSafe/
 │
 ├── src/
-│   ├── app/      → Application entry point
-│   ├── ui/       → Java Swing UI components
-│   ├── file/     → Folder scanning and file handling logic
-│   ├── crypto/   → AES encryption and decryption services
-│   └── util/     → Utility classes and custom exceptions
+│ ├── app/ → Application entry point
+│ ├── ui/ → Java Swing UI components
+│ ├── file/ → Folder scanning and file handling logic
+│ ├── crypto/ → AES encryption and decryption services
+│ └── util/ → Utility classes and custom exceptions
 │
-├── out/          → Compiled output (ignored in Git)
+├── out/ → Compiled output (ignored in Git)
 ├── README.md
 ```
 
